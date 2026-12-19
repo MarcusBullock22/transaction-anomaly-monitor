@@ -1,6 +1,6 @@
 # Transaction Anomaly Monitor
 
-[Open the Streamlit dashboard](https://python-nexcayvkimedufvc96bgrk.streamlit.app/)
+[Open the Streamlit dashboard](https://transaction-anomaly-monitor.streamlit.app/)
 
 How much review work does a detector create? This app fits an Isolation Forest to 500 synthetic transactions and scores a combined set containing 10 deliberately unusual records. Compare flagged rows with the known labels to see which records a reviewer would inspect.
 
