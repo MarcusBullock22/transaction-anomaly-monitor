@@ -13,8 +13,8 @@ python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-## Try your own data
+## Input schema and interpretation
 
-Use a CSV with numeric columns named `quantity`, `unit_price`, `discount_percent` and `days_to_ship`. Start with synthetic or anonymized records. The model uses a fixed random seed and a contamination parameter of 0.02.
+The CSV importer expects numeric columns named `quantity`, `unit_price`, `discount_percent` and `days_to_ship`. The model uses a fixed random seed and a contamination parameter of 0.02.
 
 The built-in example reuses the ordinary training rows for scoring. Its metrics demonstrate the review workflow and should not be interpreted as an independent estimate of production accuracy. A flagged transaction calls for investigation, especially when uploaded data follows a different distribution.
